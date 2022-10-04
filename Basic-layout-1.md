@@ -41,4 +41,9 @@ Het enige wat ik nu nog niet goed snap aan mijn huidige code is grid-template-co
 ```
 
 * Integreren
+
+Ik heb de code die ik heb geschreven gecommit en gepushed naar github. 
+
 * Testen
+
+Het lukt mij niet om nu deze opdracht te openen met github pages.
