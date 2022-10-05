@@ -23,3 +23,5 @@ Ik vond het best makkelijk om dit te maken.
 Ik heb mijn code gecommit en gepushed naar github.
 
 * Testen
+
+[Basic Layout 8](https://r20222.github.io/the-client-layout-in-css/src/basic/basic-layout-8.html)
