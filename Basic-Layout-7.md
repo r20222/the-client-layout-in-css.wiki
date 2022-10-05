@@ -16,3 +16,5 @@ Bij het bouwen heb ik de code overgeschreven van mijn breakdown schets en ik was
 Ik heb mijn code gecommit en gepushed naar github.
 
 * Testen
+
+[Basic Layout 7](https://r20222.github.io/the-client-layout-in-css/src/basic/basic-layout-7.html)
