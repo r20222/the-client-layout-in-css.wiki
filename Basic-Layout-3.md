@@ -27,3 +27,5 @@ Ik weet het niet helemaal zeker of ik het nu snap maar ik denk dat ik grid-templ
 Ik heb mijn code gecommit en gepushed naar github.
 
 * testen
+
+[Basic Layout 3](https://r20222.github.io/the-client-layout-in-css/src/basic/basic-layout-3.html)
