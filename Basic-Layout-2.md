@@ -17,3 +17,4 @@ Bij deze opdracht ging het bouwen beter dan bij opdracht 1 en ik heb ook niet ho
 De code die ik heb geschreven heb ik gecommit en gepushed naar github. 
 
 * Testen
+[Basic Layout 2](https://r20222.github.io/the-client-layout-in-css/src/basic/basic-layout-2.html)
