@@ -17,3 +17,5 @@ Het bouwen ging heel makkelijk. Het enige is dat ik, net zoals bij mijn andere l
 Ik heb de code gecommit en gepushed naar github.
 
 * Testen
+
+[Basic Layout 9](https://r20222.github.io/the-client-layout-in-css/src/basic/basic-layout-9.html)
