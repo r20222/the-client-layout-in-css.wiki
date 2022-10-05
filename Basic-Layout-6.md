@@ -20,3 +20,5 @@ grid-template-columns: 1fr 3fr 1.5fr;
 Ik heb de code die ik heb geschreven gecommit en gepushed naar github.
 
 * Testen
+
+[Basic Layout 6](https://r20222.github.io/the-client-layout-in-css/src/basic/basic-layout-6.html)
