@@ -45,4 +45,5 @@ Het enige wat ik nu nog niet goed snap aan mijn huidige code is grid-template-co
 Ik heb de code die ik heb geschreven gecommit en gepushed naar github. 
 
 * Testen
-Ik ben erachter gekomen dat de link naar het resultaat dit is:[Basic Layout 1](https://r20222.github.io/the-client-layout-in-css/src/basic/basic-layout-1.html)
+Ik ben erachter gekomen dat de link naar het resultaat dit is:
+[Basic Layout 1](https://r20222.github.io/the-client-layout-in-css/src/basic/basic-layout-1.html)
