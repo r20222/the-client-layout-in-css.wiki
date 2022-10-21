@@ -26,4 +26,4 @@ Ik heb de code gecommit en gepushed naar github.
 
 ## Testen
 
-[Advanced layout 1](https://r20222.github.io/the-client-layout-in-css/src/advanced/advanced-layout-2.html)
+[Advanced layout 2](https://r20222.github.io/the-client-layout-in-css/src/advanced/advanced-layout-2.html)
