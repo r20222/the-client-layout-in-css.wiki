@@ -7,6 +7,7 @@ Bij het analyseren van advanced layout 2 zag ik dat de header en nav over elkaar
 Bekijk hieronder mijn breakdown schets met code: 
 ![IMG_20221021_152926 2477](https://user-images.githubusercontent.com/101579892/197207642-d0a61313-631e-4f28-821c-a2beeddc3196.jpg)
 
+Deze code heb ik wel iets moeten aanpassen.
 
 ## Bouwen
 
