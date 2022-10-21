@@ -25,4 +25,4 @@ Ik heb de code gecommit en gepushed naar github.
 
 ## Testen
 
-https://r20222.github.io/the-client-layout-in-css/src/advanced/advanced-layout-1.html
+[Advanced layout 1](https://r20222.github.io/the-client-layout-in-css/src/advanced/advanced-layout-1.html)
