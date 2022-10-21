@@ -1,12 +1,15 @@
-Analyseren
+## Analyseren
+
 Bij het analyseren van advanced layout 1 zag ik dat er kolommen leeg gelaten moesten worden.
 
-Ontwerpen
+## Ontwerpen
+
 Bekijk hieronder mijn breakdown schets met code: 
 ![IMG_20221021_142457 2475](https://user-images.githubusercontent.com/101579892/197195376-cab2d86a-0171-44e2-b5d4-c251aba5d692.jpg)
 
 
-Bouwen
+## Bouwen
+
 Het bouwen was een uitdaging omdat ik nog niet wist hoe ik een kolom leeg kon laten. Dit heb ik nu geleerd. Je kan dit aangeven bij grid-template-areas met een punt. bekijk de code hieronder:
 
 ```CSS
@@ -16,7 +19,8 @@ Het bouwen was een uitdaging omdat ik nog niet wist hoe ik een kolom leeg kon la
           " .  main main "
           " .  footer  footer";
 ```
-Integreren
+## Integreren
+
 Ik heb de code gecommit en gepushed naar github.
 
-Testen
+## Testen
