@@ -24,3 +24,5 @@ Het bouwen was een uitdaging omdat ik nog niet wist hoe ik een kolom leeg kon la
 Ik heb de code gecommit en gepushed naar github.
 
 ## Testen
+
+https://r20222.github.io/the-client-layout-in-css/src/advanced/advanced-layout-1.html
